@@ -1,17 +1,28 @@
 {
-  "name": "project-folder",
-  "version": "1.0.0",
+  "name": "signature-verification-system",
+  "version": "2.0.0",
   "description": "基于模式识别的手写签名身份验证应用程序，实现自动化识别与真伪鉴别功能。",
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "vite build",
+    "build": "tsc && vite build",
     "preview": "vite preview"
   },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
   "devDependencies": {
+    "@types/react": "^18.3.18",
+    "@types/react-dom": "^18.3.5",
+    "@vitejs/plugin-react": "^4.3.4",
+    "autoprefixer": "^10.4.20",
+    "postcss": "^8.4.49",
+    "tailwindcss": "^3.4.17",
+    "typescript": "^5.7.3",
     "vite": "^5.4.21"
   },
-  "keywords": [],
+  "keywords": ["signature", "verification", "react", "typescript", "canvas", "tailwindcss"],
   "author": "",
-  "license": "ISC"
+  "license": "MIT"
 }
